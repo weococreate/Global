@@ -1,6 +1,61 @@
 [
   {
     "currency": "USD",
+    "institution": "Federal Reserve System",
+    "speaker": "Lisa D Cook",
+    "title": "The US economy in global context",
+    "url": "https://www.bis.org/speeches/20261203-us-economy-global-context",
+    "description": "Speech by Ms Lisa D Cook, Member of the Board of Governors of the Federal Reserve System, at the XXIX Annual Conference of the Central Bank of Chile, Santiago de Chile, 20 November 2026.",
+    "date": "2026-12-03",
+    "summary_raw": "[待摘要：本機無 ANTHROPIC_API_KEY，需人工或有金鑰的 session 補上]",
+    "summarized_by": "pending"
+  },
+  {
+    "currency": "EUR",
+    "institution": "European Central Bank",
+    "speaker": "Boris Vujčić",
+    "title": "Resilience in an age of shocks - lessons from central and eastern Europe",
+    "url": "https://www.bis.org/speeches/20261203-resilience-age-shocks-lessons-central-and-eastern-europe",
+    "description": "Speech by Mr Boris Vujčić, Vice-President of the European Central Bank, at the Conference on European Economic Integration (CEEI) 2026, Vienna, 24 November 2026.",
+    "date": "2026-12-03",
+    "summary_raw": "[待摘要：本機無 ANTHROPIC_API_KEY，需人工或有金鑰的 session 補上]",
+    "summarized_by": "pending"
+  },
+  {
+    "currency": "CAD",
+    "institution": "Bank of Canada",
+    "speaker": "Tiff Macklem",
+    "title": "Canada’s monetary policy framework - a trusted anchor in uncertain waters",
+    "url": "https://www.bis.org/speeches/20261203-canadas-monetary-policy-framework-trusted-anchor-uncertain-waters",
+    "description": "Remarks by Mr Tiff Macklem, Governor of the Bank of Canada, at the Economic Club of Canada, Toronto, Ontario, 24 November 2026.",
+    "date": "2026-12-03",
+    "summary_raw": "[待摘要：本機無 ANTHROPIC_API_KEY，需人工或有金鑰的 session 補上]",
+    "summarized_by": "pending"
+  },
+  {
+    "currency": "USD",
+    "institution": "Federal Reserve System",
+    "speaker": "Michael S Barr",
+    "title": "Investing in America’s underserved communities",
+    "url": "https://www.bis.org/speeches/20261126-investing-americas-underserved-communities",
+    "description": "Speech by Mr Michael S Barr, Member of the Board of Governors of the Federal Reserve System, at the conference “Making missing markets: catalyzing capital and igniting innovation”, organised by the Federal Reserve Bank of New York, New York City, 18 November 2026.",
+    "date": "2026-11-26",
+    "summary_raw": "[待摘要：本機無 ANTHROPIC_API_KEY，需人工或有金鑰的 session 補上]",
+    "summarized_by": "pending"
+  },
+  {
+    "currency": "GBP",
+    "institution": "Bank of England",
+    "speaker": "Andrew Bailey",
+    "title": "The United Kingdom’s regional growth - unlocking the economy’s full potential",
+    "url": "https://www.bis.org/speeches/20261126-united-kingdoms-regional-growth-unlocking-economys-full-potential",
+    "description": "Speech by Mr Andrew Bailey, Governor of the Bank of England, at the Institute of Economic Development Conference, London, 18 September 2026.",
+    "date": "2026-11-26",
+    "summary_raw": "[待摘要：本機無 ANTHROPIC_API_KEY，需人工或有金鑰的 session 補上]",
+    "summarized_by": "pending"
+  },
+  {
+    "currency": "USD",
     "institution": "Board of Governors of the Federal Reserve System",
     "speaker": "Kevin Warsh",
     "title": "Opening remarks - Productivity and Jobs Task Force Conference",
@@ -50,28 +105,6 @@
     "title": "Acting in time",
     "url": "https://www.bis.org/speeches/20261126-acting-time",
     "description": "Keynote speech by Ms Christine Lagarde, President of the European Central Bank, at the 36th Frankfurt European Banking Congress, Frankfurt am Main, 20 November 2026.",
-    "date": "2026-11-26",
-    "summary_raw": "[待摘要：本機無 ANTHROPIC_API_KEY，需人工或有金鑰的 session 補上]",
-    "summarized_by": "pending"
-  },
-  {
-    "currency": "USD",
-    "institution": "Federal Reserve System",
-    "speaker": "Michael S Barr",
-    "title": "Investing in America’s underserved communities",
-    "url": "https://www.bis.org/speeches/20261126-investing-americas-underserved-communities",
-    "description": "Speech by Mr Michael S Barr, Member of the Board of Governors of the Federal Reserve System, at the conference “Making missing markets: catalyzing capital and igniting innovation”, organised by the Federal Reserve Bank of New York, New York City, 18 November 2026.",
-    "date": "2026-11-26",
-    "summary_raw": "[待摘要：本機無 ANTHROPIC_API_KEY，需人工或有金鑰的 session 補上]",
-    "summarized_by": "pending"
-  },
-  {
-    "currency": "GBP",
-    "institution": "Bank of England",
-    "speaker": "Andrew Bailey",
-    "title": "The United Kingdom’s regional growth - unlocking the economy’s full potential",
-    "url": "https://www.bis.org/speeches/20261126-united-kingdoms-regional-growth-unlocking-economys-full-potential",
-    "description": "Speech by Mr Andrew Bailey, Governor of the Bank of England, at the Institute of Economic Development Conference, London, 18 September 2026.",
     "date": "2026-11-26",
     "summary_raw": "[待摘要：本機無 ANTHROPIC_API_KEY，需人工或有金鑰的 session 補上]",
     "summarized_by": "pending"
